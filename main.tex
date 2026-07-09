@@ -1,0 +1,68 @@
+% ======================================================================
+% Template LaTeX público
+% Autor:       Arthur Osorio
+% Data:        8 de julho de 2026
+% Repositório: [Insira o link aqui, ex: github.com/seu-usuario/repositorio]
+% Licença:     MIT (Livre para uso, modificação e distribuição)
+% ======================================================================
+%
+% Contribuições são sempre bem-vindas! =D
+%
+% ----------------------------------------------------------------------
+% ISENÇÃO DE RESPONSABILIDADE:
+% Este template é fornecido "COMO ESTÁ", sem garantia de qualquer tipo,
+% expressa ou implícita. Em nenhum caso o autor ou detentores de direitos
+% autorais serão responsáveis por qualquer reclamação, danos ou outra
+% responsabilidade decorrente do uso ou operação deste código.
+% ----------------------------------------------------------------------
+
+
+\documentclass{ufsc-pretcc}
+
+\usepackage{csquotes}
+\usepackage[style=abnt, justify, extrayear]{biblatex}
+\addbibresource{referencias.bib} 
+
+% --- DADOS DO TRABALHO ---
+\author{Nome completo do autor}
+\title{Título Provisório}
+\subtitulo{Subtítulo (Se houver)} % Deixe em branco caso não tenha
+\orientador{Nome do orientador}
+\coorientador{Nome do coorientador} % Comente ou deixe vazio se não houver
+\cidade{Florianópolis}
+
+\begin{document}
+
+% Gera a Capa e Folha de Aprovação automaticamente
+\imprimircapa
+\imprimirfolhadeaprovacao
+
+% Sumário
+\tableofcontents
+\clearpage
+
+% --- CONTEÚDO ---
+
+\section{Objetivos}
+Descreva aqui o objetivo geral e os objetivos específicos do seu projeto de TCC.
+
+\section{Motivação}
+Apresente a justificativa e a relevância do problema na área de engenharia eletrônica.
+
+\section{Metodologia}
+Descreva os passos que serão tomados.
+
+\section{Revisão do Estado da Arte}
+Insira a fundamentação teórica e a revisão bibliográfica das tecnologias e trabalhos correlatos. Exemplo de citação usando o biblatex: \cite{overleaf2026}.
+
+\section{Cronograma}
+Apresente o planejamento temporal do projeto.
+
+\section{Recursos Necessários}
+Liste os recursos de hardware, software, equipamentos de bancada, componentes e infraestrutura que serão utilizados.
+
+% --- REFERÊNCIAS ---
+\clearpage
+\printbibliography[title={Referências Bibliográficas}]
+
+\end{document}
