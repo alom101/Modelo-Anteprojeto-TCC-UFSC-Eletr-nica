@@ -2,7 +2,7 @@
 % Template LaTeX público
 % Autor:       Arthur Osorio
 % Data:        8 de julho de 2026
-% Repositório: [Insira o link aqui, ex: github.com/seu-usuario/repositorio]
+% Repositório: https://github.com/alom101/Modelo-Anteprojeto-TCC-UFSC-Eletronica
 % Licença:     MIT (Livre para uso, modificação e distribuição)
 % ======================================================================
 %
